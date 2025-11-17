@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 800px;
+    padding-left: 70px;
+    padding-top: 10px;
+    height: 51px;
+    background-color: #EDEDED;
+}
+
+
+.box1 {
+    display: flex;
+    margin-top: 5px;
+    gap: 5px;
+    color: black;
+}
+
+
+.box2 {
+    display: flex;
+    margin-top: 5px;
+    gap: 10px;
+}
+
+
+.box2 button {
+    width: 50px;
+    height: 50px;
+    border: 0px;
+    border-radius: 50px;
+    padding-top: 5px;
+    margin-top: -14px;
+}
+
+
+header {
+    display: flex;
+    gap: 125px;
+    padding-top: 30px;
+    padding-left: 140px;
+    height: 212px;
+    box-sizing: border-box;
+}
+
+
+header input {
+    width: 392px;
+    height: 47px;
+    padding-left: 15px;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+
+
+header button {
+    width: 70px;
+    height: 46px;
+    background-color: red;
+    border: 0px;
+    border-radius: 5px;
+    margin-top: 40px;
+    margin-top: 50px;
+}
+
+
+.header-box {
+    display: flex;
+}
+
+
+.text {
+    display: flex;
+    gap: 15px;
+    margin-top: 60px;
+    margin-left: 47px;
+}
+
+
+.header-box img {
+    margin-top: -10px;
+}
+
+
+section {
+    height: 420px;
+    display: flex;
+    gap: 40px;
+    padding-left: 100px;
+    padding-right: 70px;
+    padding-top: 20px;
+}
+
+
+section p {
+    height: 46px;
+}
+
+
+.main-texts {
+    display: flex;
+    margin-top: 60px;
+    gap: 30px;
+    text-align: center;
+    padding-left: 70px;
+}
+
+
+.main-texts h1 {
+    font-size: 18px;
+    font-weight: 400px;
+}
+
+
+.main-texts h1:hover {
+    color: red;
+    cursor: pointer;
+}
+
+
+.main-texts p {
+    margin-left: 400px;
+}
+
+
+.card {
+    width: 345px;
+    height: 450px;
+    text-align: left;
+    padding-top: 18px;
+    padding-left: 26px;
+    margin-top: 45px;
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+
+}
+
+
+.card img {
+    width: 303px;
+    height: 300px;
+}
+
+
+.card h1 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+
+.card p {
+    margin-top: 8px;
+}
+
+
+.card button {
+    margin-top: 8px;
+    width: 300px;
+    height: 40px;
+    border: 0px;
+    border-radius: 5px;
+}
+
+
+.card button:hover {
+    color: white;
+    background-color: red;
+}
+
+
+.items {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 70px;
+    gap: 10px;
+}
+
+
+.items2 {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-left: 70px;
+}
+
+
+.new img {
+    margin-top: 50px;
+}
+
+
+footer {
+    height: 370px;
+    background-color: red;
+    padding-top: 50px;
+    padding-left: 70px;
+}
